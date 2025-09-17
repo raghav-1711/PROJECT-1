@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #fff;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  height: calc(100vh - 80px); 
+}
+
+.sidebar {
+  background: #000;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  color: #1db954;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.main {
+  padding: 20px;
+  background: #181818;
+  overflow-y: auto;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.songlist {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.songlist th, .songlist td {
+  padding: 10px;
+  border-bottom: 1px solid #333;
+}
+
+.songlist tr:hover {
+  background: #282828;
+  cursor: pointer;
+}
+
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #181818;
+  padding: 10px;
+  text-align: center;
+  border-top: 1px solid #333;
+}
+
+audio {
+  width: 60%;
+}
+
+.chatbox {
+  position: fixed;
+  bottom: 80px; 
+  right: 20px;
+  width: 300px;
+  background: #202020;
+  border: 1px solid #333;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+#messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  max-height: 200px;
+}
+
+.chat-input {
+  display: flex;
+}
+
+#chatInput {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  outline: none;
+  background: #121212;
+  color: white;
+}
+
+.chatbox button {
+  background: #1db954;
+  border: none;
+  cursor: pointer;
+  color: white;
+  padding: 10px;
+}

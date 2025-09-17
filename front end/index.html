@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="layout">
+
+    
+    <aside class="sidebar">
+      <h2>Spotify</h2>
+      <nav>
+        <ul>
+          <li>Home</li>
+          <li>Search</li>
+          <li>Your Library</li>
+        </ul>
+      </nav>
+      <div class="playlists">
+        <h4>Playlists</h4>
+        <ul>
+          <li>Liked Songs</li>
+          <li>My Playlist</li>
+          <li>Playlist 2</li>
+        </ul>
+      </div>
+    </aside>
+
+    
+    <main class="main">
+      <header>
+        <h1>Liked Songs</h1>
+        <p>3 songs</p>
+      </header>
+      <table class="songlist">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Title</th>
+            <th>Album</th>
+            <th>Length</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr onclick="playSong('song1.mp3')">
+            <td>1</td>
+            <td>Punkrocker</td>
+            <td>Soft Machine</td>
+            <td>4:06</td>
+          </tr>
+          <tr onclick="playSong('song2.mp3')">
+            <td>2</td>
+            <td>He's a Pirate</td>
+            <td>Soundtrack</td>
+            <td>1:31</td>
+          </tr>
+          <tr onclick="playSong('song3.mp3')">
+            <td>3</td>
+            <td>REBOOT</td>
+            <td>Zubin</td>
+            <td>1:51</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+
+  </div>
+
+  
+  <footer class="player">
+    <audio id="player" controls>
+      <source src="songs/song1.mp3" type="audio/mp3">
+    </audio>
+  </footer>
+  <div class="chatbox">
+    <div id="messages"></div>
+    <div class="chat-input">
+      <input type="text" id="chatInput" placeholder="Type a message...">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+  <h2>WebSocket Chat</h2>
+  <div id="messages"></div>
+  <input id="messageInput" type="text" placeholder="Type a message" />
+  <button onclick="sendMessage()">Send</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
